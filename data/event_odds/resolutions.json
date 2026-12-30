@@ -1003,5 +1003,20 @@
     "outcome_occurred": true,
     "last_implied_prob": 0.983,
     "last_feed_date": "2026-12-23"
+  },
+  {
+    "event_id": "geo_middle_east_ceasefire_israel-x-iran-ceasefire-continues-throughptptpt-202607162244",
+    "event_family": "oil_geopolitics",
+    "outcome_label": "december_28",
+    "source": "polymarket",
+    "source_market_id": "polymarket::0xf3b7f542408aee7b835daaaa3a5354d2ef7a6b591233d16f1876b8ef16499224",
+    "slug": "israel-x-iran-ceasefire-continues-through-december-28",
+    "question": "Israel x Iran ceasefire continues through December 28?",
+    "resolution_date": "2026-12-29",
+    "resolved_at": "2026-12-30T15:14:37Z",
+    "resolved_yes": true,
+    "outcome_occurred": true,
+    "last_implied_prob": 0.9695,
+    "last_feed_date": "2026-12-26"
   }
 ]
